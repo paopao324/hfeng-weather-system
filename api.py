@@ -169,7 +169,7 @@ class WeatherDB:
 
 # ==================== 天气API（完美无错版） ====================
 class HeFengAPI:
-    def __init__(self, api_key="471bbd6de8d747f8a9d1c6cae7016027", 
+    def __init__(self, api_key="xxxxxxxx", 
                  api_host="pu2tuqmpkh.re.qweatherapi.com"):
         self.api_key = api_key
         self.base_url = f"https://{api_host}/v7"
